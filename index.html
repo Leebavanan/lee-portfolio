@@ -3,7 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LEEBAVANAN // DATA ANALYST</title>
+<title>Leebavanan | Data Analyst — Python, SQL, Power BI, Tableau</title>
+<meta name="description" content="Leebavanan — Data Analyst and AI & Data Science graduate from Tamil Nadu, India. Turning raw data into insights with Python, SQL, Power BI, Tableau, Machine Learning and OpenCV.">
+<meta name="author" content="Leebavanan">
+<meta name="theme-color" content="#080b0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23080b0f'/%3E%3Crect x='7' y='7' width='86' height='86' rx='15' fill='none' stroke='%2300ff88' stroke-width='5'/%3E%3Ctext x='50' y='68' font-size='44' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%2300ff88'%3E%3E_%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lee-portfolio-kappa.vercel.app/">
+<meta property="og:title" content="Leebavanan — Data Analyst Portfolio">
+<meta property="og:description" content="Turning raw data into meaningful insights. Python · SQL · Power BI · Tableau · Machine Learning. Explore my projects, experience and certifications.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Leebavanan — Data Analyst Portfolio">
+<meta name="twitter:description" content="Python · SQL · Power BI · Tableau · Machine Learning. Explore my data analytics portfolio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@300;400;500;700&family=Oxanium:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -1200,7 +1211,7 @@
           <a class="contact-link" href="https://github.com/Leebavanan" target="_blank" rel="noopener">
             <span class="cl-icon">⌥</span> github.com/Leebavanan
           </a>
-          <a class="contact-link" href="#">
+          <a class="contact-link" href="https://www.google.com/maps/place/Tamil+Nadu,+India" target="_blank" rel="noopener">
             <span class="cl-icon">◎</span> Tamil Nadu, India
           </a>
         </div>
@@ -1223,7 +1234,7 @@
   </section>
 
   <footer>
-    <p>© 2025 <span>LEEBAVANAN</span> · Built with terminal aesthetics · All systems nominal</p>
+    <p>© <span id="copy-year">2026</span> <span>LEEBAVANAN</span> · Built with terminal aesthetics · All systems nominal</p>
     <p style="margin-top:6px;font-size:10px">leebavanan2226@gmail.com · Tamil Nadu, India</p>
   </footer>
 
@@ -1246,6 +1257,8 @@ function updateClock() {
 }
 updateClock();
 setInterval(updateClock, 1000);
+const copyYearEl = document.getElementById('copy-year');
+if (copyYearEl) copyYearEl.textContent = new Date().getFullYear();
 
 /* ════════════════════════════════════════════════════════════
    BIOS BOOT SEQUENCE
